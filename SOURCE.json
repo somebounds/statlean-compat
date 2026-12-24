@@ -1,0 +1,29 @@
+{
+  "repo": "statopia/statlean4",
+  "sha": "dd2c4bbc72b7c643e62985d77c84755b31aec9f5",
+  "files": {
+    "Statlean/LimitTheorems/LindebergFeller.lean": {
+      "blob": "bd7e378656dc8e2701d2dcf5d60a1f4b7a416c1d",
+      "sha256": "8f4c67fe236062cb5edc9ea332d56e25299c2620e64f42b5b11cdf8b995ed129"
+    },
+    "Statlean/CharFun/Taylor.lean": {
+      "blob": "3e856c1e0017eed9c28d791a16068740e0e5c26f",
+      "sha256": "188d4b156a07e74abb54d8dfc87f3e2e7966bdc54451dbabacc806077fd7d5f9"
+    },
+    "lean-toolchain": {
+      "blob": "4bafde2055a4b48313e35e0459d0f43331f342a5",
+      "sha256": "1a587706fb657f9bc937dd1826920e9e68e34d04505c31524357b4ae3c80d407"
+    },
+    "lake-manifest.json": {
+      "blob": "de6b0ace7394c597dcae25d188dab011860f4f46",
+      "sha256": "33af1ea74d35d1c678db85770ece52a6faac98089843b1e0481421954b3bc530"
+    }
+  },
+  "license_files": [],
+  "modules": [
+    "Statlean/LimitTheorems/LindebergFeller.lean",
+    "Statlean/CharFun/Taylor.lean"
+  ],
+  "lean": "leanprover/lean4:v4.28.0-rc1",
+  "mathlib": "5352afccd6866369be9de43f5b7ec47203555f44"
+}
